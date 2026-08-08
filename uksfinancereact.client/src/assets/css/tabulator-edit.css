@@ -1,0 +1,14 @@
+.tabulator-header-filter input {text-align:center;}
+.tabulator-page-counter {margin-right:2%;}
+.tabulator-paginator {margin-left:2%;}
+.tabulator-cell:first-child svg{transform: rotate(0deg);color: green;}
+.tabulator-cell.tbl-opened svg {transform: rotate(90deg);color: tomato;}
+.tabulator-editing {background:#eee;border-radius:15px;}
+.tabulator-editing input,.tabulator-header-filter input{background:#eee;border-radius:12px;text-indent:10px;}
+.tabulator-edit-list {border-radius:12px;padding:10px;}
+.tabulator-cell svg{margin:auto;}
+/*.tabulator-editing div { padding:5px!important;}*/
+/*.tabulator-edit-list-item {background:#eee;border-radius:25px;}
+.tabulator-edit-list-placeholder {background:transparent;border-radius:25px;}
+.tabulator-edit-list-group {background:transparent;border-radius:25px;}
+.tabulator-editable {background:#fee;}*/

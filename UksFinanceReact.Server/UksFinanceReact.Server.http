@@ -1,0 +1,6 @@
+﻿@UksFinanceReact.Server_HostAddress = https://localhost:7269
+
+
+GET {{UksFinanceReact.Server_HostAddress}}/api/area?text=string
+
+###

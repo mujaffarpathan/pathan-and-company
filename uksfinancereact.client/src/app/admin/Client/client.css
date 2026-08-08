@@ -1,0 +1,29 @@
+.MyListComponent ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.MyListComponent li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+}
+
+    .MyListComponent li:hover {
+        background-color: #eee;
+    }
+
+.MyListComponent span {
+    font-weight: normal;
+    margin-right: 10px;
+}
+
+.MyListComponent spann {
+    color: #999;
+}
+mark {
+    background-color: #eee;
+    padding: 2px;
+    border-radius: 3px;
+}

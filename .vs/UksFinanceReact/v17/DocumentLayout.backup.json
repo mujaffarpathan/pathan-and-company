@@ -1,0 +1,391 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SangliSoftware\\PathanCompany\\uks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.server\\controllers\\finance\\yearlycustomercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|solutionrelative:uksfinancereact.server\\controllers\\finance\\yearlycustomercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\components\\topbar\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\components\\topbar\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\layouts\\sidemenu\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\layouts\\sidemenu\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\layouts\\topmenu\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\layouts\\topmenu\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\dashboard\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\dashboard\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.server\\controllers\\finance\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|solutionrelative:uksfinancereact.server\\controllers\\finance\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\monthalygst\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\aaaaa\\monthalygst\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\yearly\\yearlygst\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\yearly\\yearlygst\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlygst\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlygst\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.server\\controllers\\finance\\monthlycustomercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|solutionrelative:uksfinancereact.server\\controllers\\finance\\monthlycustomercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.server\\controllers\\finance\\automassagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|solutionrelative:uksfinancereact.server\\controllers\\finance\\automassagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.server\\controllers\\finance\\quarterlycustomercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}|UksFinanceReact.Server\\UksFinanceReact.Server.csproj|solutionrelative:uksfinancereact.server\\controllers\\finance\\quarterlycustomercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\yearly\\yearlyvisitedlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\yearly\\yearlyvisitedlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\yearly\\yearlymessagestatus\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\yearly\\yearlymessagestatus\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlyvisitedlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlyvisitedlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlymessagestatus\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlymessagestatus\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\monthlyvisitedlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\aaaaa\\monthlyvisitedlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\monthlymessagestatus\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\aaaaa\\monthlymessagestatus\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\router\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\router\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\yearly\\yearlycustomerlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\yearly\\yearlycustomerlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\yearly\\yearlyinactivelist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\yearly\\yearlyinactivelist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlyinactivelist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlyinactivelist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|c:\\sanglisoftware\\pathancompany\\uks\\uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlycustomerlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}|uksfinancereact.client\\uksfinancereact.client.esproj|solutionrelative:uksfinancereact.client\\src\\app\\finance\\quarterly\\quarterlycustomerlist\\index.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\components\\TopBar\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\components\\TopBar\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\components\\TopBar\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\components\\TopBar\\index.tsx",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAIgAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-08T05:00:48.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\DashboardController.cs",
+              "RelativeDocumentMoniker": "UksFinanceReact.Server\\Controllers\\finance\\DashboardController.cs",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\DashboardController.cs",
+              "RelativeToolTip": "UksFinanceReact.Server\\Controllers\\finance\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-08T04:40:53.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\layouts\\SideMenu\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\layouts\\SideMenu\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\layouts\\SideMenu\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\layouts\\SideMenu\\index.tsx",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAADoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-08T04:38:04.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthalyGST\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthalyGST\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthalyGST\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthalyGST\\index.tsx",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAAANoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-08T04:36:38.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyCustomerList\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyCustomerList\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyCustomerList\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyCustomerList\\index.tsx",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAG8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-03T15:14:07.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyGST\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyGST\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyGST\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyGST\\index.tsx",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAAL8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-03T14:32:39.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Dashboard\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Dashboard\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Dashboard\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Dashboard\\index.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-03T14:30:32.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QuarterlyCustomerController.cs",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\QuarterlyCustomerController.cs",
+              "RelativeDocumentMoniker": "UksFinanceReact.Server\\Controllers\\finance\\QuarterlyCustomerController.cs",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\QuarterlyCustomerController.cs",
+              "RelativeToolTip": "UksFinanceReact.Server\\Controllers\\finance\\QuarterlyCustomerController.cs",
+              "ViewState": "AgIAAKMBAAAAAAAAAAAAANUBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T13:07:04.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyMessageStatus\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyMessageStatus\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyMessageStatus\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyMessageStatus\\index.tsx",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAAAC4BAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T11:34:52.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyVisitedList\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyVisitedList\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyVisitedList\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyVisitedList\\index.tsx",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAAAN4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T11:40:01.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "YearlyCustomerController.cs",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\YearlyCustomerController.cs",
+              "RelativeDocumentMoniker": "UksFinanceReact.Server\\Controllers\\finance\\YearlyCustomerController.cs",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\YearlyCustomerController.cs*",
+              "RelativeToolTip": "UksFinanceReact.Server\\Controllers\\finance\\YearlyCustomerController.cs*",
+              "ViewState": "AgIAAMUCAAAAAAAAAAAAAN4CAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T07:45:51.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\layouts\\TopMenu\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\layouts\\TopMenu\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\layouts\\TopMenu\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\layouts\\TopMenu\\index.tsx",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-08T04:55:42.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AutoMassageController.cs",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\AutoMassageController.cs",
+              "RelativeDocumentMoniker": "UksFinanceReact.Server\\Controllers\\finance\\AutoMassageController.cs",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\AutoMassageController.cs",
+              "RelativeToolTip": "UksFinanceReact.Server\\Controllers\\finance\\AutoMassageController.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAADwv18BAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T12:30:34.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MonthlyCustomerController.cs",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\MonthlyCustomerController.cs",
+              "RelativeDocumentMoniker": "UksFinanceReact.Server\\Controllers\\finance\\MonthlyCustomerController.cs",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\UksFinanceReact.Server\\Controllers\\finance\\MonthlyCustomerController.cs",
+              "RelativeToolTip": "UksFinanceReact.Server\\Controllers\\finance\\MonthlyCustomerController.cs",
+              "ViewState": "AgIAADcCAAAAAAAAAAAqwJ4CAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T13:07:28.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyGST\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyGST\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyGST\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyGST\\index.tsx",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAAMAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T11:27:10.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyInactiveList\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyInactiveList\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyInactiveList\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyInactiveList\\index.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8BAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T05:09:22.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyMessageStatus\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyMessageStatus\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyMessageStatus\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyMessageStatus\\index.tsx",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAAC4BAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T05:17:08.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyVisitedList\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyVisitedList\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyVisitedList\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Quarterly\\QuarterlyVisitedList\\index.tsx",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAAAN8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T05:21:32.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyMessageStatus\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyMessageStatus\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyMessageStatus\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyMessageStatus\\index.tsx",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAAAGcBAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T12:49:44.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyVisitedList\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyVisitedList\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyVisitedList\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\aaaaa\\MonthlyVisitedList\\index.tsx",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEIAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T13:01:39.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\router\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\router\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\router\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\router\\index.tsx",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAIIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T05:31:31.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyCustomerList\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyCustomerList\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyCustomerList\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyCustomerList\\index.tsx",
+              "ViewState": "AgIAAKUBAAAAAAAAAAAAACYBAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T11:23:57.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "index.tsx",
+              "DocumentMoniker": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyInactiveList\\index.tsx",
+              "RelativeDocumentMoniker": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyInactiveList\\index.tsx",
+              "ToolTip": "C:\\SangliSoftware\\PathanCompany\\uks\\uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyInactiveList\\index.tsx",
+              "RelativeToolTip": "uksfinancereact.client\\src\\app\\finance\\Yearly\\YearlyInactiveList\\index.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-02-04T11:31:18.771Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

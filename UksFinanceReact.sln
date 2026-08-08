@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34219.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UksFinanceReact.Server", "UksFinanceReact.Server\UksFinanceReact.Server.csproj", "{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "uksfinancereact.client", "uksfinancereact.client\uksfinancereact.client.esproj", "{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E299B7E-F58D-4397-84DF-D9D56E5FF9FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5A10635-90CD-4440-87BA-E6B60DE5CF7C}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDA138D1-914E-4AD1-8977-EDDED8DF57D6}
+	EndGlobalSection
+EndGlobal

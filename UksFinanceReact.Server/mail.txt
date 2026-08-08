@@ -1,0 +1,64 @@
+
+Reset your password Please reset your password using the following code: Q2ZESjhNT2ROZDFoN1k1RGlNdWJGMXhPQm84amhGNkIxdjcrdEYrVHJBazNMWXE3MGFQRmx0SGZ3QmlaR0paUUJIYXB6emNMeUdLTUFmNXBTVTRkaWVYcnc4UEdNd25sSDM2U1R0MEFOeUFtQ1VaVDV3MzJPVkJzVndLOE5QVFNtYS9FWko5dWdwN0lOSWpoZ1B1THJDUXdhK1hvVFllUG9NSzVRNXFUVWJJVVA4dGZza3RGR3orMmp6TUxaZ2FGcitiSDUzeldCa2VFL3RTcE1ieGYrWlk2RVBJUTl6NHVNRHhxWmVzV0N3dXhLSU5p saurabhpurohit20@gmail.com
+An error occurred while attempting to establish an SSL or TLS connection.
+
+When connecting to an SMTP service, port 25 is typically reserved for plain-text connections. If
+you intended to connect to SMTP on the SSL port, try connecting to port 465 instead. Otherwise,
+if you intended to use STARTTLS, make sure to use the following code:
+
+client.Connect ("webmail.sanglisoftware.com", 25, SecureSocketOptions.StartTls);
+
+   at MailKit.Net.Smtp.SmtpClient.ConnectAsync(String host, Int32 port, SecureSocketOptions options, CancellationToken cancellationToken)
+   at UksFinanceReact.Server.EmailSender.SendEmailAsync(String toEmail, String subject, String htmlBody) in D:\SP\2023\Web\UksFinanceReact\UksFinanceReact.Server\EmailSender.cs:line 23
+Reset your password From: SGP <saurabhpurohit@sanglisoftware.com>
+Date: Fri, 08 Dec 2023 20:49:27 +0530
+Subject: Reset your password
+Message-Id: <L4FLG5FKPLU4.KXLCQHEAVZHP2@amol1>
+To: SP <saurabhpurohit20@gmail.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+Please reset your password using the following code: Q2ZESjhNT2ROZDFoN1k1RGlNdWJGMXhPQm8vZGhYNm5lU1Q2U0RBdFpWMHU5aVlhQ1J5dXNhTHNRMXlUUjRyczF0ZHhXekd0bm4xRkR2SEtETm14QTJlN2dLTVVrMXFkRThGYkpGU2FnZjdNbGJockE4VUlnVGFxSWlYYWlxc1JuNWFwei9PUWdVcGhrLytZNFE2bm1JZ2dZWU9TRjJQMUhlZERjd3dMSmwvdFhwV0l5bmU0cjYwSjlHTG1WcWdCRjZldVVNamE3WXh1anhLSC9lV3lyQWFsai94ZlVwUGcxN2V5ajlMYU9ndFJMdW96
+ saurabhpurohit20@gmail.com
+Confirm your email From: SGP <saurabhpurohit@sanglisoftware.com>
+Date: Fri, 08 Dec 2023 20:51:16 +0530
+Subject: Confirm your email
+Message-Id: <3ERBGNFKPLU4.HRJ67XY664XH1@amol1>
+To: SP <saurabhpurohit20@gmail.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+Please confirm your account by <a href='https://localhost:7269/confirmEmail?userId=b76123f8-2490-48d4-842d-d0273677e53e&amp;code=Q2ZESjhNT2ROZDFoN1k1RGlNdWJGMXhPQm8vb3J6N0tpUVBJbDI3c0RROVBvRDdmK01OK0R1V25ETTJabiszVU1JY1hLc0ZvNytwdmFCaUVjWlNBUXB3MzF1SXJ1R3h3REYybU5kL3ArejhxMVpSamlYeGRIRlZXbmZQUEQ1VVJSZ1NsZ0R0ZHJnYU1oQ3BXMjM2OWRNTVdLbXdoOGNubmRxWTZlTm0rSFlOVXFmcFZZS0tqVms3eE5OKzV2QW92K3JoVnp3SXY0eVlNL0taa0JLajRhb0dpa2h1cE1CMlhLQ3d4NXZpUWY1MlhyREJaUU5CcG1EVXpydjNaeS9wWHdSTTV4QT09'>clicking here</a>.
+ saurabhpurohit20@gmail.com
+04-10-2024 09:09:41 PMAn error occurred while attempting to establish an SSL or TLS connection.
+
+This usually means that the SSL certificate presented by the server is not trusted by the system for one or more of
+the following reasons:
+
+1. The server is using a self-signed certificate which cannot be verified.
+2. The local system is missing a Root or Intermediate certificate needed to verify the server's certificate.
+3. A Certificate Authority CRL server for one or more of the certificates in the chain is temporarily unavailable.
+4. The certificate presented by the server is expired or invalid.
+5. The set of SSL/TLS protocols supported by the client and server do not match.
+6. You are trying to connect to a port which does not support SSL/TLS.
+
+See https://github.com/jstedfast/MailKit/blob/master/FAQ.md#ssl-handshake-exception for possible solutions.
+
+   at MailKit.Net.Smtp.SmtpClient.ConnectAsync(String host, Int32 port, SecureSocketOptions options, CancellationToken cancellationToken)
+   at UksFinanceReact.Server.EmailSender.SendEmailAsync(String toEmail, String subject, String htmlBody) in D:\UksFin\UksFinanceReact.Server\EmailSender.cs:line 23
+29-01-2025 01:35:54 PMAn error occurred while attempting to establish an SSL or TLS connection.
+
+This usually means that the SSL certificate presented by the server is not trusted by the system for one or more of
+the following reasons:
+
+1. The server is using a self-signed certificate which cannot be verified.
+2. The local system is missing a Root or Intermediate certificate needed to verify the server's certificate.
+3. A Certificate Authority CRL server for one or more of the certificates in the chain is temporarily unavailable.
+4. The certificate presented by the server is expired or invalid.
+5. The set of SSL/TLS protocols supported by the client and server do not match.
+6. You are trying to connect to a port which does not support SSL/TLS.
+
+See https://github.com/jstedfast/MailKit/blob/master/FAQ.md#ssl-handshake-exception for possible solutions.
+
+   at MailKit.Net.Smtp.SmtpClient.ConnectAsync(String host, Int32 port, SecureSocketOptions options, CancellationToken cancellationToken)
+   at UksFinanceReact.Server.EmailSender.SendEmailAsync(String toEmail, String subject, String htmlBody) in C:\SangliSoftware\PathanCompany\uks\UksFinanceReact.Server\EmailSender.cs:line 23

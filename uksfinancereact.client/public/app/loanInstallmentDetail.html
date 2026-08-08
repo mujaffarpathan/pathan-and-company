@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Loan Installment Details</title>
+	<link rel="stylesheet" href="assets/datatables.min.css">
+	<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+	<table id="example" class="display nowrap" style="width:100%">
+		<thead>
+			<tr>
+				<th>Sr. No.</th>
+				<th>Name</th>
+				<th>Plan</th>
+				<th>Installment Amount</th>
+				<th>Installment Date</th>
+			</tr>
+		</thead>
+	</table>
+	<script src="assets/jquery-3.7.1.min.js"></script>
+	<script src="assets/datatables.min.js"></script>
+	<script src="assets/datatable.js"></script>
+	<script>$(document).ready(function () { loadDataTable('/api/dt-installmentDetails/') })</script>
+</body>
+</html>
